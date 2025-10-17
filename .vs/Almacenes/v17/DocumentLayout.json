@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:frmusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|c:\\users\\kevin jazo\\source\\repos\\almacenes\\frmnuevouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:frmnuevouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA1FA5E6-3FAF-4DE4-99E3-08B5B91DC98A}|..\\EntidadesAlmacen\\EntidadesAlmacen.csproj|c:\\users\\kevin jazo\\source\\repos\\entidadesalmacen\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\frmnuevouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:frmnuevouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3130AB-B212-4125-B58D-E21C583C5A23}|..\\AccesoDatoss\\AccesoDatoss.csproj|c:\\users\\kevin jazo\\source\\repos\\accesodatoss\\usuarioaccesodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B32A9413-6BA0-4739-A2A7-FDB2969E31CA}|..\\LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\kevin jazo\\source\\repos\\logicanegocio\\usuariomanejador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B3130AB-B212-4125-B58D-E21C583C5A23}|..\\AccesoDatoss\\AccesoDatoss.csproj|c:\\users\\kevin jazo\\source\\repos\\accesodatoss\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:menuprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9EE1F77C-E35A-4EFA-A339-C5A8DB0C094B}|Almacenes.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA1FA5E6-3FAF-4DE4-99E3-08B5B91DC98A}|..\\EntidadesAlmacen\\EntidadesAlmacen.csproj|c:\\users\\kevin jazo\\source\\repos\\entidadesalmacen\\permisos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmNuevoUser.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmNuevoUser.cs",
+              "RelativeDocumentMoniker": "FrmNuevoUser.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmNuevoUser.cs",
+              "RelativeToolTip": "FrmNuevoUser.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwDIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:32:02.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmNuevoUser.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmNuevoUser.cs",
+              "RelativeDocumentMoniker": "FrmNuevoUser.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmNuevoUser.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmNuevoUser.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T14:10:05.254Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmUsuarios.cs",
+              "RelativeDocumentMoniker": "FrmUsuarios.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmUsuarios.cs",
+              "RelativeToolTip": "FrmUsuarios.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwv4UAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:35:21.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmUsuarios.cs",
+              "RelativeDocumentMoniker": "FrmUsuarios.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\FrmUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FrmUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T13:30:32.252Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MenuPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\MenuPrincipal.cs",
+              "RelativeDocumentMoniker": "MenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\MenuPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MenuPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:11:09.58Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\MenuPrincipal.cs",
+              "RelativeDocumentMoniker": "MenuPrincipal.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\MenuPrincipal.cs",
+              "RelativeToolTip": "MenuPrincipal.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwDYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:19:54.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAMwCUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T17:02:04.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UsuarioManejador.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\LogicaNegocio\\UsuarioManejador.cs",
+              "RelativeDocumentMoniker": "..\\LogicaNegocio\\UsuarioManejador.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\LogicaNegocio\\UsuarioManejador.cs",
+              "RelativeToolTip": "..\\LogicaNegocio\\UsuarioManejador.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:28:46.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuarioAccesoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\AccesoDatoss\\UsuarioAccesoDatos.cs",
+              "RelativeDocumentMoniker": "..\\AccesoDatoss\\UsuarioAccesoDatos.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\AccesoDatoss\\UsuarioAccesoDatos.cs",
+              "RelativeToolTip": "..\\AccesoDatoss\\UsuarioAccesoDatos.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:19:34.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Permisos.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\EntidadesAlmacen\\Permisos.cs",
+              "RelativeDocumentMoniker": "..\\EntidadesAlmacen\\Permisos.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\EntidadesAlmacen\\Permisos.cs",
+              "RelativeToolTip": "..\\EntidadesAlmacen\\Permisos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:15:13.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\EntidadesAlmacen\\Usuario.cs",
+              "RelativeDocumentMoniker": "..\\EntidadesAlmacen\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\EntidadesAlmacen\\Usuario.cs",
+              "RelativeToolTip": "..\\EntidadesAlmacen\\Usuario.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvxMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T16:13:09.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\AccesoDatoss\\Conexion.cs",
+              "RelativeDocumentMoniker": "..\\AccesoDatoss\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\AccesoDatoss\\Conexion.cs",
+              "RelativeToolTip": "..\\AccesoDatoss\\Conexion.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T15:38:05.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Kevin Jazo\\source\\repos\\Almacenes\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T15:25:57.166Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
